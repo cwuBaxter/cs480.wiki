@@ -1,0 +1,1 @@
+[Google docs of the SRS](https://docs.google.com/document/d/1ifuXqTRWs9sqjrQKdOQCTnvyYzJXqSqTHfGIP6nyxz0/edit?usp=sharing)
